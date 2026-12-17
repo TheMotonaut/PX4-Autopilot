@@ -1,0 +1,14 @@
+#!/bin/sh
+#
+# NXP MIMXRT1064-EVK specific board sensors init
+#------------------------------------------------------------------------------
+#
+# UART mapping on the MIMXRT1064-EVK:
+#
+# LPUART3       /dev/ttyS0      CONSOLE (Arduino J22 D0/D1)
+# LPUART1       /dev/ttyS1      TELEM1  (OpenSDA virtual COM port, J45/J46)
+#
+#------------------------------------------------------------------------------
+
+# Arduino A0 (J23-1) analog input, used as battery voltage sense
+board_adc start
